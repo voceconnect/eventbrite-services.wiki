@@ -16,3 +16,14 @@ Plugins included
 
 1. Upload entire widget-data directory to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
+
+## Screenshots
+
+![Export Screen](https://raw.githubusercontent.com/voceconnect/eventbrite-services/master/screenshot-1.png)  
+1. Plugin name and description  
+
+![Export Screen](https://raw.githubusercontent.com/voceconnect/eventbrite-services/master/screenshot-2.png)  
+2. Eventbrite Keyring connection  
+
+![Export Screen](https://raw.githubusercontent.com/voceconnect/eventbrite-services/master/screenshot-3.png)  
+3. Eventbrite settings page
