@@ -14,7 +14,7 @@ Plugins included
 
 ## Installation
 
-1. Upload entire widget-data directory to the `/wp-content/plugins/` directory
+1. Upload entire eventbrite-services directory to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 
 ## Screenshots
